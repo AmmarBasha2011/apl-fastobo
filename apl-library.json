@@ -3,7 +3,7 @@
  "package": "fastobo",
  "version": "1.0.0",
  "title": "مكتبة fastobo للغة APL",
- "description": "مكتبة fastobo للغة APL. كلمات عربية للغة APL تلف حزمة fastobo.",
+ "description": "تحليل أنطولوجيات OBO الطبية الحيوية بأسماء عربية: التحميل والتنقّل في رسمها.",
  "entry": "fastobo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
