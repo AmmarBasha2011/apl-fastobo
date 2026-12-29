@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة fastobo للغة APL
 
 مكتبة fastobo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastobo`.
